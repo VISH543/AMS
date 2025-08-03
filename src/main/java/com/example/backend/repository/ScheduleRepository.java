@@ -1,0 +1,10 @@
+package com.example.backend.repository;
+
+import com.example.backend.model.Schedule;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface ScheduleRepository extends JpaRepository<Schedule, Long> {
+    // You now get findAll(), findById(), save(), deleteById(), etc. automatically
+}
